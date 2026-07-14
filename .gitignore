@@ -1,0 +1,7 @@
+# Local/editor artifacts
+.ipynb_checkpoints/
+.docx_inspect/
+~$*.docx
+
+# The submission report is maintained separately from the source repository.
+*.docx
